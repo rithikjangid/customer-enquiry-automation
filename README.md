@@ -1,12 +1,12 @@
 # Customer enquiry automation
 
-**[Try the live browser demo](https://rithik-automation-lab.onrender.com/routing.html)** · [Portfolio](https://rithikjangid.github.io/) · [Combined deployment source](https://github.com/rithikjangid/automation-lab)
+**[Try the live browser demo](https://rithikjangid.github.io/automation-lab/routing.html)** · [Portfolio](https://rithikjangid.github.io/) · [Combined deployment source](https://github.com/rithikjangid/automation-lab)
 
-No installation is required for the hosted demo. Render’s free service may take a minute to wake up. Use sample enquiries only; this demonstration does not send messages.
+No installation is required for the hosted demo. The browser downloads Python packages on first use. Use sample enquiries only; this demonstration does not send messages.
 
 A customer asks about delivery and a refund in the same message. Sending a tracking reply alone would miss half the request. This local triage tool routes mixed requests to a person and prepares a draft for clear enquiries. It sends no messages.
 
-![Example delivery enquiry](demo.png)
+![Latest browser demo](https://raw.githubusercontent.com/rithikjangid/automation-lab/portfolio-previews/captures/routing.jpg)
 
 ## How it works
 
@@ -59,3 +59,8 @@ The tests exercise 14 hand-written routing cases plus invalid input. These are d
 ## Practice
 
 Compare “Please track my order” and “Please update my email address”. Inspect the scores. Add three new sales examples, restart the server, then check a different sales phrase and rerun the tests.
+
+
+## Publishing updates
+
+Edit `app.py` for Python, `index.html` for the page and its hero summary, and `project.js` or `project.css` for interactions and styling. Push to `main`. Automation Lab checks for changes every 30 minutes and refreshes the demo and portfolio after validation. Keep the standalone markers, API paths and demo selectors intact. New dependencies or files require a matching update to the lab importer. Documentation and tests stay in this repository.

@@ -68,3 +68,18 @@ def handle(enquiry: Enquiry):
 @app.get("/", include_in_schema=False)
 def demo():
     return FileResponse(ROOT / "index.html")
+
+# Standalone web assets
+@app.get("/project.css", include_in_schema=False)
+def styles():
+    return FileResponse(Path(__file__).with_name("project.css"))
+
+
+@app.get("/project.js", include_in_schema=False)
+def script():
+    return FileResponse(Path(__file__).with_name("project.js"))
+
+
+@app.get("/workflow.json", include_in_schema=False)
+def workflow_download():
+    return FileResponse(Path(__file__).with_name("workflow.json"))
