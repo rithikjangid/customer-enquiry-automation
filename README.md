@@ -1,5 +1,9 @@
 # Customer enquiry automation
 
+**[Try the live browser demo](https://rithik-automation-lab.onrender.com/routing.html)** · [Portfolio](https://rithikjangid.github.io/) · [Combined deployment source](https://github.com/rithikjangid/automation-lab)
+
+No installation is required for the hosted demo. Render’s free service may take a minute to wake up. Use sample enquiries only; this demonstration does not send messages.
+
 A customer asks about delivery and a refund in the same message. Sending a tracking reply alone would miss half the request. This local triage tool routes mixed requests to a person and prepares a draft for clear enquiries. It sends no messages.
 
 ![Example delivery enquiry](demo.png)
